@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Curriculum vitae of Sven Jacobs. Mobile full-stack software engineer."
+    />
+    <meta name="author" content="Sven Jacobs" />
+    <title>Sven Jacobs – CV</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="assets/modern-normalize/css/modern-normalize.min.css"
+    />
+    <style>
+      @font-face {
+        font-family: "Roboto";
+        font-style: normal;
+        font-weight: 400;
+        src:
+          url(https://fonts.bunny.net/roboto/files/roboto-latin-400-normal.woff2)
+            format("woff2"),
+          url(https://fonts.bunny.net/roboto/files/roboto-latin-400-normal.woff)
+            format("woff");
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+          U+FEFF, U+FFFD;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Roboto";
+        font-style: normal;
+        font-weight: 500;
+        src:
+          url(https://fonts.bunny.net/roboto/files/roboto-latin-500-normal.woff2)
+            format("woff2"),
+          url(https://fonts.bunny.net/roboto/files/roboto-latin-500-normal.woff)
+            format("woff");
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+          U+FEFF, U+FFFD;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Roboto";
+        font-style: normal;
+        font-weight: 700;
+        src:
+          url(https://fonts.bunny.net/roboto/files/roboto-latin-700-normal.woff2)
+            format("woff2"),
+          url(https://fonts.bunny.net/roboto/files/roboto-latin-700-normal.woff)
+            format("woff");
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+          U+FEFF, U+FFFD;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Roboto Mono";
+        font-style: normal;
+        font-weight: 500;
+        src:
+          url(https://fonts.bunny.net/roboto-mono/files/roboto-mono-latin-500-normal.woff2)
+            format("woff2"),
+          url(https://fonts.bunny.net/roboto-mono/files/roboto-mono-latin-500-normal.woff)
+            format("woff");
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+          U+FEFF, U+FFFD;
+        font-display: swap;
+      }
+
+      :root {
+        --color-background: rgb(239, 239, 239);
+        --color-text: rgb(44, 48, 58);
+        --color-muted: rgb(88, 93, 105);
+        --color-line: rgb(200, 202, 207);
+        --color-accent: rgb(238, 88, 88);
+        --date-column: 11.5rem;
+      }
+
+      @media screen and (prefers-color-scheme: dark) {
+        :root {
+          --color-background: rgb(44, 48, 58);
+          --color-text: rgb(223, 224, 226);
+          --color-muted: rgb(172, 176, 185);
+          --color-line: rgb(82, 87, 100);
+        }
+      }
+
+      /* All sizes are in rem, so the whole page scales from here. */
+      html {
+        font-size: clamp(100%, 0.9rem + 0.4vw, 125%);
+      }
+
+      body {
+        max-width: 56rem;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 2rem;
+        background-color: var(--color-background);
+        color: var(--color-text);
+        font-family: "Roboto", sans-serif;
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+
+      h1,
+      h2,
+      h3,
+      p,
+      ul,
+      ol,
+      dl,
+      dd {
+        margin: 0;
+        padding: 0;
+      }
+
+      ul,
+      ol {
+        list-style: none;
+      }
+
+      a {
+        color: inherit;
+        text-underline-offset: 0.2em;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 3px;
+      }
+
+      @media (hover: hover) {
+        a:hover {
+          color: var(--color-accent);
+        }
+      }
+
+      header {
+        display: grid;
+        gap: 1rem;
+      }
+
+      #me {
+        display: block;
+        width: 6rem;
+        height: 6rem;
+        border-radius: 5px;
+        box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.45);
+      }
+
+      h1 {
+        font-size: 2.25rem;
+        line-height: 1.15;
+      }
+
+      .headline {
+        margin-top: 0.25rem;
+        font-size: 1.2rem;
+        font-weight: 500;
+      }
+
+      .contact {
+        margin-top: 0.75rem;
+        padding-left: 1.1rem;
+        font-size: 0.9rem;
+        list-style: disc;
+      }
+
+      .contact li::marker {
+        color: var(--color-accent);
+      }
+
+      section {
+        margin-top: 2rem;
+      }
+
+      h2 {
+        margin-bottom: 1rem;
+        padding-bottom: 0.3rem;
+        border-bottom: 2px solid var(--color-accent);
+        font-size: 1.3rem;
+        line-height: 1.3;
+      }
+
+      .entry {
+        display: grid;
+        gap: 0.15rem 1.5rem;
+      }
+
+      .entry + .entry {
+        margin-top: 1.5rem;
+      }
+
+      .label {
+        color: var(--color-muted);
+        font-family: "Roboto Mono", monospace;
+        font-size: 0.8rem;
+        font-weight: 500;
+        line-height: 1.5rem;
+      }
+
+      h3 {
+        font-size: 1.1rem;
+        line-height: 1.5rem;
+      }
+
+      .nowrap {
+        white-space: nowrap;
+      }
+
+      .employer {
+        font-weight: 500;
+      }
+
+      .place {
+        color: var(--color-muted);
+        font-weight: 400;
+      }
+
+      .description {
+        margin-top: 0.35rem;
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        margin-top: 0.6rem;
+        font-size: 0.8rem;
+        font-weight: 500;
+      }
+
+      .tags li {
+        padding: 0.05rem 0.5rem;
+        border: 1px solid var(--color-line);
+        border-radius: 5px;
+      }
+
+      .compact .entry + .entry {
+        margin-top: 0.6rem;
+      }
+
+      @media screen and (min-width: 40rem) {
+        body {
+          padding: 3rem 2.5rem;
+        }
+
+        header {
+          grid-template-columns: auto 1fr;
+          align-items: center;
+          gap: 1.75rem;
+        }
+
+        #me {
+          width: 8.5rem;
+          height: 8.5rem;
+        }
+
+        .entry {
+          grid-template-columns: var(--date-column) 1fr;
+        }
+      }
+
+      @page {
+        size: A4;
+        margin: 11mm 16mm;
+      }
+
+      @media print {
+        :root {
+          --color-background: white;
+          --date-column: 10.5rem;
+        }
+
+        html {
+          font-size: 9pt;
+        }
+
+        body {
+          max-width: none;
+          padding: 0;
+          line-height: 1.35;
+        }
+
+        header {
+          grid-template-columns: auto 1fr;
+          align-items: center;
+          gap: 1.75rem;
+        }
+
+        /* Shadows are rasterized in PDFs. */
+        #me {
+          width: 6.5rem;
+          height: 6.5rem;
+          box-shadow: none;
+        }
+
+        /* One row keeps the CV on a single page. */
+        .contact {
+          display: flex;
+          gap: 2rem;
+        }
+
+        section {
+          margin-top: 1rem;
+        }
+
+        h2 {
+          margin-bottom: 0.5rem;
+          break-after: avoid;
+        }
+
+        a {
+          text-decoration: none;
+        }
+
+        .entry {
+          grid-template-columns: var(--date-column) 1fr;
+          break-inside: avoid;
+        }
+
+        .entry + .entry {
+          margin-top: 0.7rem;
+        }
+
+        .compact .entry + .entry {
+          margin-top: 0.2rem;
+        }
+
+        .label,
+        h3 {
+          line-height: 1.3rem;
+        }
+
+        .description {
+          margin-top: 0.15rem;
+        }
+
+        .tags {
+          margin-top: 0.3rem;
+        }
+
+        p {
+          orphans: 3;
+          widows: 3;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        id="me"
+        src="assets/images/me.webp"
+        width="400"
+        height="400"
+        alt="Portrait of Sven Jacobs"
+      />
+      <div>
+        <h1>Sven Jacobs</h1>
+        <p class="headline">Mobile full-stack software engineer</p>
+        <ul class="contact">
+          <li>Germany</li>
+          <li><a href="mailto:mail@svenjacobs.com">mail@svenjacobs.com</a></li>
+          <li><a href="https://svenjacobs.com/">svenjacobs.com</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Profile</h2>
+        <p>
+          Software engineer specialising in Android since 2011, with
+          professional software development experience since 2002. Always keen
+          to learn and share knowledge. Creates and contributes to open source
+          projects.
+        </p>
+      </section>
+
+      <section>
+        <h2>Work Experience</h2>
+        <ol>
+          <li class="entry">
+            <p class="label">Nov 2014 – Present</p>
+            <div>
+              <h3>Expert Mobile Developer</h3>
+              <p class="employer">
+                REWE digital <span class="place">· Cologne, Germany</span>
+              </p>
+              <p class="place">
+                Expert since Apr 2025, previously Mobile Developer
+              </p>
+              <p class="description">
+                Develop Android apps and mobile backends for several REWE Group
+                brands, with millions of users, 4.5+ star ratings and 99%
+                crash-free rates. Have used AI tools (LLMs) in development since
+                2025, and work confidently with or without them.
+              </p>
+              <ul class="tags">
+                <li>Android</li>
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Firebase</li>
+                <li>TypeScript</li>
+                <li>Node.js</li>
+                <li>AI</li>
+                <li>LLM</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="label">Mar 2013 – Oct 2014</p>
+            <div>
+              <h3>Consultant, Mobility Consulting</h3>
+              <p class="employer">
+                Acando
+                <span class="place">· Greater Düsseldorf Area, Germany</span>
+              </p>
+              <p class="description">
+                Designed and developed Android apps. Built a middleware solution
+                (backend and frontend) for synchronising and visualising data on
+                mobile devices.
+              </p>
+              <ul class="tags">
+                <li>Android</li>
+                <li>Java</li>
+                <li>Web</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="label">Jul 2011 – Feb 2013</p>
+            <div>
+              <h3>Consultant / Developer, Mobile Solutions</h3>
+              <p class="employer">
+                ORBIT Gesellschaft für Applikations- und Informationssysteme mbH
+                <span class="place">· Bonn, Germany</span>
+              </p>
+              <p class="description">
+                Designed and developed Android apps for clients in industries
+                such as car rental and food. Developed the ORBIT Mobility
+                Connector and client projects based on it.
+              </p>
+              <ul class="tags">
+                <li>Android</li>
+                <li>Java</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="label">Jul 2007 – Jun 2011</p>
+            <div>
+              <h3>Web Developer</h3>
+              <p class="employer">
+                Germanwings GmbH <span class="place">· Cologne, Germany</span>
+              </p>
+              <p class="description">
+                Developed and maintained the online booking system (NewSkies,
+                SkySales) and website. Also worked on internal software, quality
+                assurance and search engine optimisation.
+              </p>
+              <ul class="tags">
+                <li>C#</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="label">Aug 2002 – Jun 2007</p>
+            <div>
+              <h3>Software Developer</h3>
+              <p class="employer">
+                TEDSoft GmbH <span class="place">· Bonn, Germany</span>
+              </p>
+              <p class="description">
+                Designed and developed software, supported customers and managed
+                projects.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="compact">
+        <h2>Education</h2>
+        <ol>
+          <li class="entry">
+            <p class="label">Aug 2002 – Jan 2005</p>
+            <div>
+              <h3>Vocational qualification in software development</h3>
+              <p class="employer">
+                <span lang="de">Heinrich-Hertz-Berufskolleg</span>
+                <span class="place">· Bonn, Germany</span>
+              </p>
+              <p class="place">
+                <span lang="de">Fachinformatiker Anwendungsentwicklung</span>
+              </p>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="label">Sep 1992 – Jun 2001</p>
+            <div>
+              <h3>
+                Secondary school leaving certificate
+                <span class="nowrap">(A-level equivalent)</span>
+              </h3>
+              <p class="place"><span lang="de">Abitur</span></p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="compact">
+        <h2>Certifications &amp; Training</h2>
+        <ol>
+          <li class="entry">
+            <p class="label">Nov 2025</p>
+            <div>
+              <h3>
+                Coroutines Mastery
+                <span class="place">· kt.academy (Marcin Moskala)</span>
+              </h3>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="label">Jun 2025</p>
+            <div>
+              <h3>
+                Jetpack Compose and Internals (cohort)
+                <span class="place">· Jorge Castillo</span>
+              </h3>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="label">Sep 2012</p>
+            <div>
+              <h3>
+                Functional Programming Principles in Scala
+                <span class="place">· Coursera</span>
+              </h3>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="label">Apr 2010</p>
+            <div>
+              <h3>Oracle / Sun Certified Java Programmer for Java 6</h3>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="compact">
+        <h2>Skills</h2>
+        <dl>
+          <div class="entry">
+            <dt class="label">Engineering</dt>
+            <dd>
+              Android, Kotlin, Jetpack Compose, Firebase, Java, TypeScript,
+              Node.js, Web, AI/LLM tools
+            </dd>
+          </div>
+          <div class="entry">
+            <dt class="label">Languages</dt>
+            <dd>German (native), English (professional working proficiency)</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+  </body>
+</html>
