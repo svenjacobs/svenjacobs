@@ -250,6 +250,27 @@
         border-radius: 5px;
       }
 
+      .tags [class] {
+        border-color: var(--tag-background);
+        background-color: var(--tag-background);
+        color: var(--tag-text, white);
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .android {
+        --tag-background: rgb(61, 220, 132);
+        --tag-text: rgb(44, 48, 58);
+      }
+
+      .kotlin {
+        --tag-background: rgb(127, 82, 255);
+      }
+
+      .compose {
+        --tag-background: rgb(40, 108, 220);
+      }
+
       .compact .entry + .entry {
         margin-top: 0.6rem;
       }
@@ -412,9 +433,9 @@
                 2025, and work confidently with or without them.
               </p>
               <ul class="tags">
-                <li>Android</li>
-                <li>Kotlin</li>
-                <li>Jetpack Compose</li>
+                <li class="android">Android</li>
+                <li class="kotlin">Kotlin</li>
+                <li class="compose">Jetpack Compose</li>
                 <li>Firebase</li>
                 <li>TypeScript</li>
                 <li>Node.js</li>
@@ -437,7 +458,7 @@
                 mobile devices.
               </p>
               <ul class="tags">
-                <li>Android</li>
+                <li class="android">Android</li>
                 <li>Java</li>
                 <li>Web</li>
               </ul>
@@ -457,7 +478,7 @@
                 Connector and client projects based on it.
               </p>
               <ul class="tags">
-                <li>Android</li>
+                <li class="android">Android</li>
                 <li>Java</li>
               </ul>
             </div>
